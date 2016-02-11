@@ -1,0 +1,25 @@
+Welcome to the just_for_fun wiki!
+
+
+* [A3](https://github.com/miberev/Emt/wiki/Vaatimusm%C3%A4%C3%A4rittely)			
+* [B3](https://github.com/H8262/Ohjelmistosuunnittelu-kehitys/wiki/Vaatimusm%C3%A4%C3%A4rittely)				
+* [C3]()					
+* [D3]()					
+* [E3](https://github.com/SnakeRule/PetCapsule-Projekti/wiki/Vaatimusm%C3%A4%C3%A4rittely)				
+* [F3](https://github.com/Taikakaulin/Joku/wiki/Vaatimusmaarittely)				
+* [G3](https://github.com/Jusqu123/kaatispaikka/wiki/Vaatimusm%C3%A4%C3%A4rittely-Jusqu123)				
+* [H3]()					
+* [I3](https://github.com/nikiliuhanen/ryhm-AARO/wiki/Vaatimusm%C3%A4%C3%A4rittely)				
+* [J3](https://github.com/K1516/kaatopaikka/wiki/Vaatimusm%C3%A4%C3%A4rittely)				
+
+* [A4](https://github.com/aamoJL/ohj-suun/wiki/Vaatimusmaarittely)
+* [B4](https://github.com/Randray/Pet_capsule/wiki)
+* [C4](https://github.com/JuuPee/Ohjelmistosuunnittelu_ja_testaus/wiki/vaatimusm%C3%A4%C3%A4rittely)
+* [D4](https://github.com/Zpiralh/Sh1tCapsule/wiki/Vaatimusm%C3%A4%C3%A4rittely)
+* [E4](http://github.com/)
+* [F4](https://github.com/Liizio/Kayttisproju/wiki/vaatimusm%C3%A4%C3%A4rittely)
+* [G4](https://github.com/Gitvalt/ohjelmiston_suunnittelu_G4/wiki/Vaatimusm%C3%A4%C3%A4rittely)
+* [H4](https://github.com/Miggooo/TT0S0100/wiki/Vaatimusm%C3%A4%C3%A4rittely)
+* [I4]()
+* [J4]()
+* [K4](https://github.com/K2961/Ohjelmistokehitys/wiki/vaatimusmaarittelu)
