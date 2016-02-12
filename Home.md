@@ -40,6 +40,7 @@ Järjestelmäprojekti
 * Ryhmä-C: https://github.com/jannehakala/catastrophic_games
 * Ryhmä-D: https://github.com/g8605/
 * Ryhmä-E: https://github.com/Replica94/SysProjE
+* Ryhmö-F: https://github.com/jani-kahkonen/IZP2010/wiki
 * Ryhmä-G: https://github.com/gstring/
 * Ryhmä-H
 * Ryhmä-I: https://github.com/MikPak/iaso
