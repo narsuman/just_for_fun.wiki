@@ -31,3 +31,14 @@ Welcome to the just_for_fun wiki!
 * [I4]()
 * [J4]()
 * [K4](https://github.com/K2961/Ohjelmistokehitys/wiki/vaatimusmaarittelu)
+
+
+Järjestelmäprojekti
+
+* Ryhmä-A: github.com/LauriKauhanen/calm-temple-8514
+* Ryhmä-C: github.com/jannehakala/catastrophic_games
+* Ryhmä-D: github.com/g8605/
+* Ryhmä-E: github.com/Replica94/SysProjE
+* Ryhmä-G: github.com/gstring/
+* Ryhmä-I: github.com/MikPak/iaso
+* Ryhmä-J: https://github.com/TeamJargon/IIZP2010-system-project/wiki
