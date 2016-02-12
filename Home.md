@@ -35,10 +35,12 @@ Welcome to the just_for_fun wiki!
 
 Järjestelmäprojekti
 
-* Ryhmä-A: github.com/LauriKauhanen/calm-temple-8514
-* Ryhmä-C: github.com/jannehakala/catastrophic_games
-* Ryhmä-D: github.com/g8605/
-* Ryhmä-E: github.com/Replica94/SysProjE
-* Ryhmä-G: github.com/gstring/
-* Ryhmä-I: github.com/MikPak/iaso
+* Ryhmä-A: https://github.com/LauriKauhanen/calm-temple-8514
+* Ryhmä-B
+* Ryhmä-C: https://github.com/jannehakala/catastrophic_games
+* Ryhmä-D: https://github.com/g8605/
+* Ryhmä-E: https://github.com/Replica94/SysProjE
+* Ryhmä-G: https://github.com/gstring/
+* Ryhmä-H
+* Ryhmä-I: https://github.com/MikPak/iaso
 * Ryhmä-J: https://github.com/TeamJargon/IIZP2010-system-project/wiki
