@@ -36,7 +36,7 @@ Welcome to the just_for_fun wiki!
 Järjestelmäprojekti
 
 * Ryhmä-A: https://github.com/LauriKauhanen/calm-temple-8514/wiki
-* Ryhmä-B
+* Ryhmä-B: https://github.com/tarvainen/glowing-dollop/wiki
 * Ryhmä-C: https://github.com/jannehakala/catastrophic_games/wiki
 * Ryhmä-D: https://github.com/g8605/DWord/wiki
 * Ryhmä-E: https://github.com/Replica94/SysProjE/wiki
