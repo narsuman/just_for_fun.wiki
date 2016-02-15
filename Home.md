@@ -37,7 +37,7 @@ Järjestelmäprojekti
 
 * Ryhmä-A: https://github.com/LauriKauhanen/calm-temple-8514/wiki
 * Ryhmä-B
-* Ryhmä-C: https://github.com/jannehakala/catastrophic_games
+* Ryhmä-C: https://github.com/jannehakala/catastrophic_games/wiki
 * Ryhmä-D: https://github.com/g8605/DWord/wiki
 * Ryhmä-E: https://github.com/Replica94/SysProjE/wiki
 * Ryhmö-F: https://github.com/jani-kahkonen/IZP2010/wiki
