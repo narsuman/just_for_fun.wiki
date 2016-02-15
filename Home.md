@@ -41,7 +41,7 @@ Järjestelmäprojekti
 * Ryhmä-D: https://github.com/g8605/DWord/wiki
 * Ryhmä-E: https://github.com/Replica94/SysProjE/wiki
 * Ryhmö-F: https://github.com/jani-kahkonen/IZP2010/wiki
-* Ryhmä-G: https://github.com/gstring/
+* Ryhmä-G: https://github.com/g-string/G-String_Project/wiki
 * Ryhmä-H: https://github.com/H9574/ProjektiYmparistoIIZT2010/wiki
 * Ryhmä-I: https://github.com/MikPak/iaso/wiki
 * Ryhmä-J: https://github.com/TeamJargon/IIZP2010-system-project/wiki
