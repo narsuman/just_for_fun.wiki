@@ -1,5 +1,25 @@
 Welcome to the just_for_fun wiki!
 
+
+[D-ream tiimi](https://gitlab.com/TTOS0800-dreamteam/project)
+[E-cho tiimi](https://gitlab.com/Echo_admin/Project_Echo.git)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 * [A1](https://github.com/PanuParviainen/Jetsoni/wiki/Vaatimusm%C3%A4%C3%A4rittely)
 * [B1](https://github.com/Haxxori/PetCapsule/wiki/Vaatimusm%C3%A4%C3%A4rittely)
 * [C1](https://github.com/k3rm1t/tts0s100/wiki/vaatimusmaarittely)
