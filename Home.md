@@ -4,6 +4,7 @@ Welcome to the just_for_fun wiki!
 
 | Team | Link |
 |:-:|:-:|
+| A | [A-uraxgroup] |
 | C | [C-eksi](https://gitlab.com/TeamCeksi/Team-Project/wikis/requirement-specification) | 
 | D | [D-ream tiimi](https://gitlab.com/TTOS0800-dreamteam/project) |
 | E | [E-cho tiimi](https://gitlab.com/Echo_admin/Project_Echo.git) |
