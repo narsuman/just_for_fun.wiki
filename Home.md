@@ -12,7 +12,7 @@ Welcome to the just_for_fun wiki!
 
 
 
-### Vanhoja projekteja 2017
+### Vanhoja projekteja kevät 2016
 
 
 Järjestelmäprojekti
