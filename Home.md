@@ -4,8 +4,9 @@ Welcome to the just_for_fun wiki!
 
 | Team | Link |
 |:-:|:-:|
-| A | [A-uraxgroup] |
+| A | [A-uraxgroup](https://gitlab.com/auraxgroup/main-project/wikis/home) |
 | C | [C-eksi](https://gitlab.com/TeamCeksi/Team-Project/wikis/requirement-specification) | 
+| B | [B-odka](https://gitlab.com/bodka-project/Wololoo/wikis/home)
 | D | [D-ream tiimi](https://gitlab.com/TTOS0800-dreamteam/project) |
 | E | [E-cho tiimi](https://www.gitlab.com/Echo_admin/Project_Echo/wikis/home) |
 | F | [F-arssi](https://gitlab.com/bilebucket/farssi-projekti/wikis/projektisopimus) |
