@@ -7,7 +7,7 @@ Welcome to the just_for_fun wiki!
 | A | [A-uraxgroup] |
 | C | [C-eksi](https://gitlab.com/TeamCeksi/Team-Project/wikis/requirement-specification) | 
 | D | [D-ream tiimi](https://gitlab.com/TTOS0800-dreamteam/project) |
-| E | [E-cho tiimi](https://gitlab.com/Echo_admin/Project_Echo.git) |
+| E | [E-cho tiimi](https://www.gitlab.com/Echo_admin/Project_Echo/wikis/home) |
 | F | [F-arssi](https://gitlab.com/bilebucket/farssi-projekti/wikis/projektisopimus) |
 | H | [H-oo tiimi](https://gitlab.com/ryhmahoo/TTSOS0800-TTSOS0900/wikis/home) |
 | I | [I-team](https://gitlab.com/phakala/Ohjelmistoprojekti/wikis/home) |
